@@ -53,3 +53,6 @@ Adapted UI/data patterns after inspecting private TableArc files: src/components
 - Timing profiles and story scaffolds are unvalidated at real tables. There is no full D&D mechanical module, automatic adjudication, executable TableArc map/rules engine, or universal runtime guarantee.
 - No private TableArc code/assets or external service credentials were copied in this revision. The public site's earlier TableArc CSS reuse remains documented above.
 - Canonical integration branch remains main; v0.3 work is on feat/director-workspace in draft PR #1 pending browser validation. Expected Pages URL could not be verified. Do not claim deployment until a successful Pages build and representative live interaction are observed.
+
+## v0.4.0 identity integration
+Original FINITE logo PNGs, v0.2 transformation MP4s and poster imported from Drive (see assets/identity/provenance.json). Public landing now uses ivory/navy/gold editorial design and user-initiated video playback. Director retains dark workspace and adds a simplified SVG hourglass driven by the session timer; Architect uses a light editorial palette. No gameplay logic or story contract changed. Browser and Pages verification still pending. To roll back, revert the identity integration commit; prior session storage keys unchanged.

@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "source": "FINITE — Identity Assets / secondary Google Drive",
+  "assets": [
+    {
+      "name": "logo-white.png",
+      "driveId": "1Epu6t9ZEs0fhHIkT5JHObQwgELgcBnyA",
+      "gitBlob": "06059de75eb86248822f4c5e7428016e61255b72"
+    },
+    {
+      "name": "logo-transparent.png",
+      "driveId": "1KZ8Zts38PnZhKd8uArlD4NW5W9JVgGCf",
+      "gitBlob": "743cf1b767b0a655a2616e9e2ce8d08f45e279f2"
+    },
+    {
+      "name": "transformation-poster.jpg",
+      "driveId": "1E-mfCr4hOdXPk7X-xFMu76RX816NdX1J",
+      "gitBlob": "83457cc053d5880862627c094c318e568167a095"
+    },
+    {
+      "name": "transformation-wide.mp4",
+      "driveId": "18i0GlMCSQHYR-fqMuY7Gz02mR-6EItdn",
+      "gitBlob": "666153b1d38386e7b7e11c795cc1662a9213a41a"
+    },
+    {
+      "name": "transformation-square.mp4",
+      "driveId": "1mQnDSKNUD0rNjAJtHovlD1vvrLPdQsYW",
+      "gitBlob": "9be00463a9d33979541f9b2f5021f483067a2a88"
+    }
+  ],
+  "note": "Original rendered files; no source archives or full WAV published. Timer SVG is a new simplified functional adaptation, not an extraction of the master SVG."
+}
