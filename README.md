@@ -61,3 +61,7 @@ Original FINITE logo PNGs, v0.2 transformation MP4s and poster imported from Dri
 The public landing page uses the original 12.5-second TableArc-to-FINITE v0.2 widescreen reveal as a skippable opening. Muted autoplay with optional sound, reduced-motion and data-saver bypass, replay on refresh, no replay on back/forward or direct anchor entry. Playback failure releases the overlay. Director and Architect remain uninterrupted. Committed directly to main.
 
 Opening correction: every normal landing page entry or reload plays the original reveal, with a branded fallback while video loads. Duplicate in-content video section removed; Architect and Director unchanged.
+
+
+## Public landing refresh — 2026-12-12
+The public landing presents FINITE as a development preview, separates methodology, scenario scaffolds, and experimental workspaces, and states the validation gaps explicitly. Existing Architect, Director, story links and local storage contracts are unchanged. The opening uses the corrected standalone FINITE v0.2 square MP4 at 2.5x speed (nominal 5 seconds), silent, with a 6-second absolute deadline and 1.8-second startup deadline. Normal direct visits/reloads still play the intro; reduced-motion, data-saver, slow-network, back/forward and anchor-entry bypasses remain. The full reveal is available via an explicit link. No full theme WAV or private source archive is published. Revert the public landing commit to restore the previous experience. Browser/live Pages validation remains required.
