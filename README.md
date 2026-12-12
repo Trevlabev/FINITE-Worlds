@@ -56,3 +56,6 @@ Adapted UI/data patterns after inspecting private TableArc files: src/components
 
 ## v0.4.0 identity integration
 Original FINITE logo PNGs, v0.2 transformation MP4s and poster imported from Drive (see assets/identity/provenance.json). Public landing now uses ivory/navy/gold editorial design and user-initiated video playback. Director retains dark workspace and adds a simplified SVG hourglass driven by the session timer; Architect uses a light editorial palette. No gameplay logic or story contract changed. Browser and Pages verification still pending. To roll back, revert the identity integration commit; prior session storage keys unchanged.
+
+## Opening animation
+The public landing page uses the original 12.5-second TableArc-to-FINITE v0.2 widescreen reveal as a skippable opening. Muted autoplay with optional sound, reduced-motion and data-saver bypass, replay on refresh, no replay on back/forward or direct anchor entry. Playback failure releases the overlay. Director and Architect remain uninterrupted. Committed directly to main.
