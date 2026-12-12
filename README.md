@@ -22,3 +22,18 @@ Extract scenario data, core scheduling and presentation into separate modules on
 
 ## Rollback
 Use GitHub to revert the change that caused a regression, preserving history, and verify Pages publishes the reverted revision. To disable the site, change Pages settings. No prior website existed at initial implementation.
+
+## Director v0.2.0 candidate
+
+Open `director.html` from the project site. The landing page no longer runs a duplicate Director implementation. The workspace offers a beat > scene > encounter index, five live time displays, opening/finale/closure gates, authored resolution suggestions, explicit GM-confirmed outcomes, consequence log, notes, local persistence, native FINITE JSON v1 import (staged preview) and story/session export. Beat and scene clocks measure cumulative active encounter play time; the session clock also includes planning time while running. Pause stops all clocks. Previous v0.1 browser data is retained and exportable, not silently migrated.
+
+### Import contract
+Download the sample package from the workspace for an editable template. Native schema requires metadata (type=finite.adventure, version=1, id, title, author, premise, duration, reserve), ordered beats (opening, zero or more elastic, finale, closure), scenes and encounters. IDs must be globally unique across beats, scenes and encounters. Each nested budget must fit its parent; total beat budgets plus reserve cannot exceed duration. Required encounters are reserved for anchors. Each encounter needs a bounded-resolution procedure and explicit suggested outcomes. The GM decides actual results. Native import is limited to 2 MB and is staged before replacement.
+
+TableArc authored adventure package v1 (SRD 5.1) can be converted to a downloadable review-only draft for 2–20 scenes. The adapter uses explicit scene order when valid and maps scene packets into reference fields. First/last scenes are proposed anchors; a closure and four-hour budget are proposed. Review all assumptions and edit source.conversion from draft to reviewed before native import. No automatic migration of separate encounters, actors, maps, fictional clocks, state triggers or route logic. No PDF/Word prose parsing yet.
+
+### Source and provenance
+Adapted UI/data patterns after inspecting private TableArc files: src/components/FoundrySceneIndex.jsx (443d0b716431b67787dfc95efb36e4e0f5956443), ScenePacketCard.jsx (c4bc93b7ff09670c3fd4ff9fb772851e4d6f295b), AdventureImportPreviewPanel.jsx (e30a073e9ce310ef2c5720df3efd4268d4d00329), src/adventure/authoredAdventurePackage.js (6d3bfbe4c9bd54d03d6a9b85a136bc5fd1313a19), playableAdventureModuleContract.js (0fc4d49da771f1206582c33a846fa0bab4ac2ac3), and src/styles/tablearc-design-system.css (dc21639aee98f2ff52ac75931fcdf07f9c1a7886). New vanilla JS/CSS implementation, not a copy of private engine source or binary assets. Landing retains previously reused public CSS. TableArc conversion is a partial content adapter, not runtime interoperability.
+
+### Verification
+13 initial core assertions, a synthetic TableArc conversion check, 15 simulated-DOM flow checks (including import rejection and staging, pause, cutoff guidance, consequences, closure, reload and reset), and JavaScript syntax check passed. Actual browser rendering, mobile, downloads, accessibility and live Pages verification remain untested. The prototype scenario is system-neutral and not independently playtested. Forced resolution is advisory; no automatic story outcome or absolute runtime guarantee.
