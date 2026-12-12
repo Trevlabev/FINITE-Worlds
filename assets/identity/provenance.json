@@ -26,6 +26,12 @@
       "name": "transformation-square.mp4",
       "driveId": "1mQnDSKNUD0rNjAJtHovlD1vvrLPdQsYW",
       "gitBlob": "9be00463a9d33979541f9b2f5021f483067a2a88"
+    },
+    {
+      "name": "standalone-reveal-square.mp4",
+      "driveId": "18qrZL9Sd-0xXtmBdBP883szSUQlWfdfL",
+      "gitBlob": "e9ccde7b92123158f8677b925a0d792afd58402e",
+      "note": "Corrected standalone FINITE v0.2; 12.5-second music-backed original. Public intro plays at 2.5x, muted, with six-second hard deadline."
     }
   ],
   "note": "Original rendered files; no source archives or full WAV published. Timer SVG is a new simplified functional adaptation, not an extraction of the master SVG."
