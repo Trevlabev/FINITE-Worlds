@@ -37,3 +37,19 @@ Adapted UI/data patterns after inspecting private TableArc files: src/components
 
 ### Verification
 13 initial core assertions, a synthetic TableArc conversion check, 15 simulated-DOM flow checks (including import rejection and staging, pause, cutoff guidance, consequences, closure, reload and reset), and JavaScript syntax check passed. Actual browser rendering, mobile, downloads, accessibility and live Pages verification remain untested. The prototype scenario is system-neutral and not independently playtested. Forced resolution is advisory; no automatic story outcome or absolute runtime guarantee.
+
+## Director + Architect v0.3.0 development candidate (2026-12-12)
+
+### Changes
+- Landing page now links to both workspaces and two original library scaffolds: The City That Dies at Midnight (240 minutes, 7 encounters) and The Last Train to Nowhere (120 minutes, 5 encounters). Deep links ask before replacing a populated session; use the Director library selector to reload updated built-in content.
+- Shared `finite-core.js` owns structural validation, time budgets, profile selection, admission, next-encounter recommendation and playtest statistics. Built-in content lives in `adventures/`.
+- Director displays a planned beat timeline with elapsed-time cursor, individual budgets, brief/standard/expanded profiles where authored, and suggestions for shorter eligible profiles. Active encounters cannot expand to a longer profile; shortening does not reset elapsed time. The GM still determines outcomes. Optional encounters must fit remaining elastic, scene and beat budgets. Anchor encounters remain available when overdue.
+- Architect provides a separate local working copy: metadata, selected beat/scene/encounter fields, resolution profiles, outcomes, optional scene addition/removal, full JSON editing, native and TableArc draft import, conversion review and validated JSON export. It does not silently replace a Director session. Apply edits before navigating or exporting. New drafts start from the sample template, not an empty story.
+- Playtest summary and JSON report show resolved counts, timing, overruns and recorded pacing interventions. Results are observations, not proof that the format works in all circumstances.
+
+### Validation and known limitations
+- 22 combined assertions passed using JavaScript execution and simulated DOM interaction: both story contracts, gates, profile selection and overrun advice, invalid profile and reserved ID rejection, deep link, timeline, clock, completion, Architect edits, malformed JSON rejection, and landing links. A further focused assertion verifies the shorter-profile recommendation at the cutoff. Earlier v0.2 tests remain historical; actual browser rendering, touch responsiveness, file downloads, accessibility and production Pages delivery still need verification.
+- Existing v0.2 local sessions remain separate from Architect drafts; older adventure content may not contain new profiles. Export before replacing any session. The v0.1 export remains available.
+- Timing profiles and story scaffolds are unvalidated at real tables. There is no full D&D mechanical module, automatic adjudication, executable TableArc map/rules engine, or universal runtime guarantee.
+- No private TableArc code/assets or external service credentials were copied in this revision. The public site's earlier TableArc CSS reuse remains documented above.
+- Canonical integration branch remains main; v0.3 work is on feat/director-workspace in draft PR #1 pending browser validation. Expected Pages URL could not be verified. Do not claim deployment until a successful Pages build and representative live interaction are observed.
