@@ -22,3 +22,37 @@ Extract scenario data, core scheduling and presentation into separate modules on
 
 ## Rollback
 Use GitHub to revert the change that caused a regression, preserving history, and verify Pages publishes the reverted revision. To disable the site, change Pages settings. No prior website existed at initial implementation.
+
+## Director v0.2.0 candidate
+
+Open `director.html` from the project site. The landing page no longer runs a duplicate Director implementation. The workspace offers a beat > scene > encounter index, five live time displays, opening/finale/closure gates, authored resolution suggestions, explicit GM-confirmed outcomes, consequence log, notes, local persistence, native FINITE JSON v1 import (staged preview) and story/session export. Beat and scene clocks measure cumulative active encounter play time; the session clock also includes planning time while running. Pause stops all clocks. Previous v0.1 browser data is retained and exportable, not silently migrated.
+
+### Import contract
+Download the sample package from the workspace for an editable template. Native schema requires metadata (type=finite.adventure, version=1, id, title, author, premise, duration, reserve), ordered beats (opening, zero or more elastic, finale, closure), scenes and encounters. IDs must be globally unique across beats, scenes and encounters. Each nested budget must fit its parent; total beat budgets plus reserve cannot exceed duration. Required encounters are reserved for anchors. Each encounter needs a bounded-resolution procedure and explicit suggested outcomes. The GM decides actual results. Native import is limited to 2 MB and is staged before replacement.
+
+TableArc authored adventure package v1 (SRD 5.1) can be converted to a downloadable review-only draft for 2–20 scenes. The adapter uses explicit scene order when valid and maps scene packets into reference fields. First/last scenes are proposed anchors; a closure and four-hour budget are proposed. Review all assumptions and edit source.conversion from draft to reviewed before native import. No automatic migration of separate encounters, actors, maps, fictional clocks, state triggers or route logic. No PDF/Word prose parsing yet.
+
+### Source and provenance
+Adapted UI/data patterns after inspecting private TableArc files: src/components/FoundrySceneIndex.jsx (443d0b716431b67787dfc95efb36e4e0f5956443), ScenePacketCard.jsx (c4bc93b7ff09670c3fd4ff9fb772851e4d6f295b), AdventureImportPreviewPanel.jsx (e30a073e9ce310ef2c5720df3efd4268d4d00329), src/adventure/authoredAdventurePackage.js (6d3bfbe4c9bd54d03d6a9b85a136bc5fd1313a19), playableAdventureModuleContract.js (0fc4d49da771f1206582c33a846fa0bab4ac2ac3), and src/styles/tablearc-design-system.css (dc21639aee98f2ff52ac75931fcdf07f9c1a7886). New vanilla JS/CSS implementation, not a copy of private engine source or binary assets. Landing retains previously reused public CSS. TableArc conversion is a partial content adapter, not runtime interoperability.
+
+### Verification
+13 initial core assertions, a synthetic TableArc conversion check, 15 simulated-DOM flow checks (including import rejection and staging, pause, cutoff guidance, consequences, closure, reload and reset), and JavaScript syntax check passed. Actual browser rendering, mobile, downloads, accessibility and live Pages verification remain untested. The prototype scenario is system-neutral and not independently playtested. Forced resolution is advisory; no automatic story outcome or absolute runtime guarantee.
+
+## Director + Architect v0.3.0 development candidate (2026-12-12)
+
+### Changes
+- Landing page now links to both workspaces and two original library scaffolds: The City That Dies at Midnight (240 minutes, 7 encounters) and The Last Train to Nowhere (120 minutes, 5 encounters). Deep links ask before replacing a populated session; use the Director library selector to reload updated built-in content.
+- Shared `finite-core.js` owns structural validation, time budgets, profile selection, admission, next-encounter recommendation and playtest statistics. Built-in content lives in `adventures/`.
+- Director displays a planned beat timeline with elapsed-time cursor, individual budgets, brief/standard/expanded profiles where authored, and suggestions for shorter eligible profiles. Active encounters cannot expand to a longer profile; shortening does not reset elapsed time. The GM still determines outcomes. Optional encounters must fit remaining elastic, scene and beat budgets. Anchor encounters remain available when overdue.
+- Architect provides a separate local working copy: metadata, selected beat/scene/encounter fields, resolution profiles, outcomes, optional scene addition/removal, full JSON editing, native and TableArc draft import, conversion review and validated JSON export. It does not silently replace a Director session. Apply edits before navigating or exporting. New drafts start from the sample template, not an empty story.
+- Playtest summary and JSON report show resolved counts, timing, overruns and recorded pacing interventions. Results are observations, not proof that the format works in all circumstances.
+
+### Validation and known limitations
+- 22 combined assertions passed using JavaScript execution and simulated DOM interaction: both story contracts, gates, profile selection and overrun advice, invalid profile and reserved ID rejection, deep link, timeline, clock, completion, Architect edits, malformed JSON rejection, and landing links. A further focused assertion verifies the shorter-profile recommendation at the cutoff. Earlier v0.2 tests remain historical; actual browser rendering, touch responsiveness, file downloads, accessibility and production Pages delivery still need verification.
+- Existing v0.2 local sessions remain separate from Architect drafts; older adventure content may not contain new profiles. Export before replacing any session. The v0.1 export remains available.
+- Timing profiles and story scaffolds are unvalidated at real tables. There is no full D&D mechanical module, automatic adjudication, executable TableArc map/rules engine, or universal runtime guarantee.
+- No private TableArc code/assets or external service credentials were copied in this revision. The public site's earlier TableArc CSS reuse remains documented above.
+- Canonical integration branch remains main; v0.3 work is on feat/director-workspace in draft PR #1 pending browser validation. Expected Pages URL could not be verified. Do not claim deployment until a successful Pages build and representative live interaction are observed.
+
+## v0.4.0 identity integration
+Original FINITE logo PNGs, v0.2 transformation MP4s and poster imported from Drive (see assets/identity/provenance.json). Public landing now uses ivory/navy/gold editorial design and user-initiated video playback. Director retains dark workspace and adds a simplified SVG hourglass driven by the session timer; Architect uses a light editorial palette. No gameplay logic or story contract changed. Browser and Pages verification still pending. To roll back, revert the identity integration commit; prior session storage keys unchanged.
