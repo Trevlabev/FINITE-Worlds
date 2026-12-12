@@ -59,3 +59,5 @@ Original FINITE logo PNGs, v0.2 transformation MP4s and poster imported from Dri
 
 ## Opening animation
 The public landing page uses the original 12.5-second TableArc-to-FINITE v0.2 widescreen reveal as a skippable opening. Muted autoplay with optional sound, reduced-motion and data-saver bypass, replay on refresh, no replay on back/forward or direct anchor entry. Playback failure releases the overlay. Director and Architect remain uninterrupted. Committed directly to main.
+
+Opening correction: every normal landing page entry or reload plays the original reveal, with a branded fallback while video loads. Duplicate in-content video section removed; Architect and Director unchanged.
