@@ -98,3 +98,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.7.3 — Research lab
 [Research protocol](docs/FINITE-RESEARCH-PROTOCOL-v0.7.3.md). Manual and archive-seeded anonymous pilot records, individual questionnaires, explicit closure and wall time, descriptive cohort and timing summaries, validated JSON import/export. No human evidence bundled. Print heading correction. Run `node tests/research.test.cjs`.
+
+## v0.8.0 — Visual Narrative Unit authoring
+[Architect contract](docs/FINITE-ARCHITECT-v0.8.md). Function lanes, editable method units, fact sources, state, culmination and observed prerequisites. Existing package schema, explicit draft initialization, validated apply, protected reference deletion and unchanged multiline media preservation. Run `node tests/architect-method.test.cjs`.
