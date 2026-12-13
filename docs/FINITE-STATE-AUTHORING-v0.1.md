@@ -1,0 +1,13 @@
+# FINITE state & information authoring standard — candidate v0.1
+2026-12-12. Implementation extension to the Method v0.1, not a new approved methodology.
+ 
+## State
+Track knowledge, relationships, assets, threats, commitments, world conditions and character decisions. Treat a scene as a possible source of change, not a prescribed action. State differences survive convergence. Compression may simplify procedure, but not erase facts, earned advantages, intentions, commitments or meaningful participation.
+ 
+## Package extension (optional)
+method.state.version=1. variables: id, title, dimension, initial, values (enum), encounter (one authoritative encounter ID), effects [{outcome, value}]. This narrow model derives a value from an exact authored outcome. A custom or unmapped outcome is labeled as unmapped; the actual result remains authoritative. It does not grant a benefit or imply a negative result. For dynamic commitments, corrections and emergent state, append GM ledger entries by dimension. This is not a general mutation engine; no automatic relationship/asset changes from elapsed time. 
+facts: id, title, statement, essential, sources [{encounter, delivery}]. Essential information requires two or more distinct authored sources, one being a required finale encounter. Two sources are the minimum pilot validator; authors should prefer three independent, credible delivery routes when practicable. The GM confirms disclosure only during an active authored source; selecting or resolving an encounter never confirms knowledge automatically. Missing confirmations surface during the finale without blocking resolution. Disclosing baseline information does not award optional resources or trust. 
+Session records retain narrativeDiscoveries {factId:{encounter,at}} and narrativeLedger [{dimension,text,encounter,at}]. Append corrections rather than silently overwriting history. All records are local and excluded from player display. Existing packages remain valid; no migration of saved copies.
+ 
+## Validation and limitations
+Structural checks reject unknown references, duplicate IDs, invalid enum values, and essential facts without a required finale fallback. They do not verify clue independence, quality, timing, or actual comprehension. Manual entries are not evaluated as conditions yet. The next step is a function-based graph using explicit state predicates and reviewed state transitions; do not make the current enum projection a general solver. Human pilot testing is still required.
