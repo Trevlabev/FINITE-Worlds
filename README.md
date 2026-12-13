@@ -107,3 +107,6 @@ Individual editable approach, outcome, dependency, NPC and handout cards. Multil
 
 ## v0.8.2 — Adventure construction
 Clean standard-duration skeletons, budget-aware development structure creation, duplication, reordering, movement, removal and single structural undo. [Contract](docs/FINITE-ARCHITECT-STRUCTURE-v0.8.2.md). Run `node tests/architect-structure.test.cjs`.
+
+## v0.8.3 — Interactive narrative graph
+[Graph contract](docs/FINITE-ARCHITECT-GRAPH-v0.8.3.md). Draggable local nodes, explicit dependency arrows, zoom and fit, validated connection editing and structural undo. Run `node tests/architect-graph.test.cjs`.
