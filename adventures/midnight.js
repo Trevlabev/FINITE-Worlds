@@ -56,7 +56,23 @@ const sample = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "npcs": [
+              {
+                "name": "The Witness",
+                "role": "Survivor",
+                "motivation": "Find someone who believes the building existed.",
+                "secret": "The witness remembers the disappearance even as others forget."
+              }
+            ],
+            "handouts": [
+              {
+                "title": "The missing address",
+                "text": "An address on a scrap of paper. The street still exists; the building does not."
+              }
+            ]
+          }
         }
       ]
     },
@@ -122,7 +138,24 @@ const sample = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "map": "assets/scenes/archive-map.svg",
+            "npcs": [
+              {
+                "name": "The Clerk",
+                "role": "Archivist",
+                "motivation": "Secure protection before handing over the ledger.",
+                "secret": "The records contain evidence of the broken pact."
+              }
+            ],
+            "handouts": [
+              {
+                "title": "Ledger fragment",
+                "text": "One line is still legible: The debt was never paid. The city stands as collateral."
+              }
+            ]
+          }
         },
         {
           "id": "cathedral",
@@ -180,7 +213,17 @@ const sample = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "npcs": [
+              {
+                "name": "The Memory Guardian",
+                "role": "Relic keeper",
+                "motivation": "Demand a meaningful sacrifice in exchange for the relic.",
+                "secret": "The guardian is an echo of the sanctuary."
+              }
+            ]
+          }
         },
         {
           "id": "executioner",
@@ -238,7 +281,17 @@ const sample = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "npcs": [
+              {
+                "name": "The Executioner",
+                "role": "Advocate of erasure",
+                "motivation": "End generations of suffering.",
+                "secret": "The executioner believes erasure is justified."
+              }
+            ]
+          }
         },
         {
           "id": "district",

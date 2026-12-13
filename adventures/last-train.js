@@ -56,7 +56,23 @@ const lastTrain = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "npcs": [
+              {
+                "name": "The Conductor",
+                "role": "Railway employee",
+                "motivation": "Bring passengers aboard before departure.",
+                "secret": "The train has a final deadline."
+              }
+            ],
+            "handouts": [
+              {
+                "title": "One-way ticket",
+                "text": "Departure: Station Zero. Destination: [missing]. Valid until the final signal."
+              }
+            ]
+          }
         }
       ]
     },
@@ -116,7 +132,24 @@ const lastTrain = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "map": "assets/scenes/carriage-map.svg",
+            "npcs": [
+              {
+                "name": "The Ticket Inspector",
+                "role": "Ledger custodian",
+                "motivation": "Refuse unrestricted access to the passenger ledger.",
+                "secret": "The tickets retain fragments of erased destinations."
+              }
+            ],
+            "handouts": [
+              {
+                "title": "Ticket ledger extract",
+                "text": "Three names, three blank destinations. A handwritten note: Do not discard the original tickets."
+              }
+            ]
+          }
         },
         {
           "id": "engine",
@@ -168,7 +201,17 @@ const lastTrain = {
                 }
               ]
             }
-          ]
+          ],
+          "production": {
+            "npcs": [
+              {
+                "name": "The Driver",
+                "role": "Engineer",
+                "motivation": "Keep the railway functioning and avoid punishment.",
+                "secret": "The engine consumes erased destinations."
+              }
+            ]
+          }
         }
       ]
     },

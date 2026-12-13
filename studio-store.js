@@ -20,8 +20,9 @@ const FiniteStudio=(()=>{
  function clearLaunch(){localStorage.removeItem(keys.launch)}
  function publicScene(x){return {title:x.s.title,location:x.s.location,narration:x.s.readAloud}}
  function publish(x){write(keys.player,{...publicScene(x),updatedAt:new Date().toISOString()})}
+ function publishPacket(packet){write(keys.player,{...packet,updatedAt:new Date().toISOString()})}
  function clearPlayer(){localStorage.removeItem(keys.player)}
  function player(){return read(keys.player,null)}
  function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));const a=document.createElement("a");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
- return {keys,copy,parse,id,library,add,remove,all,active,hasWork,archive,history,deleteRecord,launch,takeLaunch,clearLaunch,publicScene,publish,clearPlayer,player,download};
+ return {keys,copy,parse,id,library,add,remove,all,active,hasWork,archive,history,deleteRecord,launch,takeLaunch,clearLaunch,publicScene,publish,publishPacket,clearPlayer,player,download};
 })();
