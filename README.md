@@ -86,3 +86,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.6.4 — Narrative state and information delivery
 [State authoring standard](docs/FINITE-STATE-AUTHORING-v0.1.md). Optional structured state projection, explicit information confirmations, and append-only protected GM record. Last Train has six outcome-derived variables and three essential facts with three authored sources each. Finale fallback does not grant unearned resources. Custom outcomes retain their actual record and are marked unmapped. Archived state is visible in Retrospective. No generalized mutation/route solver or human validation. Run `node tests/narrative-state.test.cjs`. Existing local adventure copies unchanged.
+
+## v0.7.0 — Adaptive narrative route planner
+[Planner contract](docs/FINITE-ROUTE-PLANNER-v0.7.md). Bounded shortest-profile coverage search, selectable function lanes, active commitments, observed fact/enum prerequisites on optional units, no assumed future outcomes. Legacy anchor gates remain enforced; coverage advisory. Run `node tests/route-planner.test.cjs`. No human validation.
