@@ -89,3 +89,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.7.0 — Adaptive narrative route planner
 [Planner contract](docs/FINITE-ROUTE-PLANNER-v0.7.md). Bounded shortest-profile coverage search, selectable function lanes, active commitments, observed fact/enum prerequisites on optional units, no assumed future outcomes. Legacy anchor gates remain enforced; coverage advisory. Run `node tests/route-planner.test.cjs`. No human validation.
+
+## v0.7.1 — Unified resolution console
+[Console contract](docs/FINITE-RESOLUTION-CONSOLE-v0.7.1.md). Explicit table stage, contextual next action, estimated flexibility, essential information and protected-element reminders. Shorter profiles require explicit review and Apply. Existing controls remain available. No automatic adjudication. Run `node tests/resolution-console.test.cjs`.
