@@ -101,3 +101,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.8.0 — Visual Narrative Unit authoring
 [Architect contract](docs/FINITE-ARCHITECT-v0.8.md). Function lanes, editable method units, fact sources, state, culmination and observed prerequisites. Existing package schema, explicit draft initialization, validated apply, protected reference deletion and unchanged multiline media preservation. Run `node tests/architect-method.test.cjs`.
+
+## v0.8.1 — Structured content authoring
+Individual editable approach, outcome, dependency, NPC and handout cards. Multiline and delimiter characters retained. Unchanged fields/profile labels retained; no empty production packet added. Apply validates references atomically. Unsaved navigation warning. Run `node tests/architect-content.test.cjs`. No new registry or asset packaging yet.
