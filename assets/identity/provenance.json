@@ -32,6 +32,12 @@
       "driveId": "18qrZL9Sd-0xXtmBdBP883szSUQlWfdfL",
       "gitBlob": "e9ccde7b92123158f8677b925a0d792afd58402e",
       "note": "Corrected standalone FINITE v0.2; 12.5-second music-backed original. Public intro plays at 2.5x, muted, with six-second hard deadline."
+    },
+    {
+      "name": "../motion/arrival/finite-arrival.mp4",
+      "driveId": "1reMceN-HR6R8mB5bGdhzHOmpL7DqJ5HS",
+      "gitBlob": "7847b9699a699c4e7c81ae69a70662db0584a3bc",
+      "note": "Standard studio arrival: 768x576, 2.8s, 30 fps, silent; exact shared controller/CSS with script-relative clip URL for project Pages."
     }
   ],
   "note": "Original rendered files; no source archives or full WAV published. Timer SVG is a new simplified functional adaptation, not an extraction of the master SVG."
