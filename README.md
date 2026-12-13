@@ -104,3 +104,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.8.1 — Structured content authoring
 Individual editable approach, outcome, dependency, NPC and handout cards. Multiline and delimiter characters retained. Unchanged fields/profile labels retained; no empty production packet added. Apply validates references atomically. Unsaved navigation warning. Run `node tests/architect-content.test.cjs`. No new registry or asset packaging yet.
+
+## v0.8.2 — Adventure construction
+Clean standard-duration skeletons, budget-aware development structure creation, duplication, reordering, movement, removal and single structural undo. [Contract](docs/FINITE-ARCHITECT-STRUCTURE-v0.8.2.md). Run `node tests/architect-structure.test.cjs`.
