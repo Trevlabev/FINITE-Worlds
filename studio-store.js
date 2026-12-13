@@ -10,7 +10,7 @@ const FiniteStudio=(()=>{
  function add(a){validate(a);if(a.source?.conversion==="draft")throw Error("Review this TableArc draft in Architect first.");const items=library();const record={key:id(),added:new Date().toISOString(),adventure:copy(a)};items.push(record);write(keys.library,items);return record}
  function remove(key){write(keys.library,library().filter(x=>x.key!==key))}
  function all(){return [{key:"midnight",adventure:sample,builtin:true},{key:"last-train",adventure:lastTrain,builtin:true},...library()]}
- function active(){return read(keys.active,null)}
+ function active(){const s=read(keys.active,null);if(s&&!s.sessionId){s.sessionId=id();write(keys.active,s)}return s}
  function hasWork(s){return !!(s&&(s.elapsed||s.started!==null||s.active||s.closed||s.notes||s.log?.length||Object.keys(s.results||{}).length))}
  function archive(s,now=Date.now()){if(!hasWork(s))return null;const snapshot=copy(s);settle(snapshot,now);snapshot.sessionId=s.sessionId||id();const entry={id:snapshot.sessionId,savedAt:new Date(now).toISOString(),state:snapshot,stats:report(snapshot,now)};const list=read(keys.archive,[]).filter(x=>x.id!==entry.id);list.unshift(entry);write(keys.archive,list);s.sessionId=snapshot.sessionId;return entry}
  function history(){return read(keys.archive,[])}

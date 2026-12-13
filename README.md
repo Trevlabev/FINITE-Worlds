@@ -68,3 +68,6 @@ The public landing presents FINITE as a development preview, separates methodolo
 
 ## v0.5.0 application shell
 Worlds (app.html) provides library import, preparation and session launch; Architect saves reviewed stories into the library; Director records setup, archives replaced/completed sessions, exposes a progression map, a manual six-segment fictional clock and a separate player display; Retrospective reviews and exports local snapshots. Player display publishes only explicit scene title/location/read-aloud text. Local storage only. The progression map is a hierarchy, not a dependency graph. No actual media assets, TableArc mechanics or full graph editor added. Existing session keys retained. Revert the integration commit for rollback.
+
+### v0.5 narrative eligibility extension
+Optional elastic encounters may define requires: [{encounter: ID, outcome: optional exact outcome label}]. Validation rejects unknown references, mismatched labels, cycles and prerequisites on required anchors. Director admits only satisfied encounters, shows live eligibility, and surfaces established effects in the finale. Architect supports editing prerequisites. This is a limited dependency model, not a general graph editor; built-in stories retain their existing open exploration routes. No autonomous adjudication.
