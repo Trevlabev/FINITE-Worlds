@@ -18,7 +18,7 @@ const FiniteStructure=(()=>{
  }
  function ensureBeat(a,b,additional){const deficit=Math.max(0,sum(b.scenes)+additional-b.minutes);if(deficit>free(a))throw Error("Insufficient unallocated session time. Reduce other budgets or increase the session duration first.");b.minutes+=deficit}
  function ensureScene(a,b,s,additional){const deficit=Math.max(0,sum(s.encounters)+additional-s.minutes);ensureBeat(a,b,deficit);s.minutes+=deficit}
- function shift(list,id,delta){const i=list.findIndex(x=>x.id===id),j=i+delta;if(i<0||j<0||j>=list.length)throw Error("Already at the boundary.");[list[i],list[j]]=[list[j],list[i]]}
+ function shift(list,id,delta){if(delta!==1&&delta!==-1)throw Error("Choose earlier or later.");const i=list.findIndex(x=>x.id===id),j=i+delta;if(i<0||j<0||j>=list.length)throw Error("Already at the boundary.");[list[i],list[j]]=[list[j],list[i]]}
  function removeRefs(a,ids){const set=new Set(ids);if(flatten(a).some(x=>!set.has(x.e.id)&&(x.e.requires||[]).some(r=>set.has(r.encounter))))throw Error("Remove dependent encounter prerequisites before deletion.");A.removeUnits(a,ids)}
  function trim(a,b,s){if(!s.encounters.length)b.scenes=b.scenes.filter(x=>x.id!==s.id);if(!b.scenes.length)a.beats=a.beats.filter(x=>x.id!==b.id)}
  function apply(original,selected,op,seed){
