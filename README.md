@@ -80,3 +80,6 @@ Run `node tests/production.test.cjs` for the maintained pure/model checks. The s
 
 ## v0.6.2 — TableArc-informed interface
 Shared FINITE workspace tokens, light editorial reading surface, navy story rail, gold active markers, original line icons, compact live situation strip, and a two-column scene/outcome workspace on wide screens. Responsive mobile retains one-column focus views. Theme adapted from TableArc master 678b77f46cf85191366302b8858e11a7d6c29756, especially tablearc-design-system.css and tablearc-experience.css, CurrentScenePanel, RightRailPanel and ScenePacketCard. Original HTML/CSS/JS implementation; no TableArc engine or private source shipped. No changes to adventure contracts, storage, timers, or adjudication. Player display retains cinematic dark theme. Revert commit for rollback.
+
+## v0.6.3 — Method research pilot
+[Working method](docs/FINITE-METHOD-v0.1.md) and [pilot worksheet](docs/FINITE-001-PLAYTEST.md). Optional narrative-unit metadata, manual readiness, earned culmination opportunities and lower-bound estimate. Last Train: five optional investigation units; original anchor IDs/outcomes retained. New sessions use updated library copy. Existing saves unchanged. Legacy anchor gates remain; no general graph solver or certification. Run `node tests/method.test.cjs`.
