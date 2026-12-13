@@ -92,3 +92,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.7.1 — Unified resolution console
 [Console contract](docs/FINITE-RESOLUTION-CONSOLE-v0.7.1.md). Explicit table stage, contextual next action, estimated flexibility, essential information and protected-element reminders. Shorter profiles require explicit review and Apply. Existing controls remain available. No automatic adjudication. Run `node tests/resolution-console.test.cjs`.
+
+## v0.7.2 — FINITE-001 complete research manuscript
+[Read/print](last-train-manuscript.html) · [Authoring notes](docs/FINITE-001-MANUSCRIPT.md). Eight expanded units, five dramatic roles, player handouts, GM worksheet and separate feedback forms. No certification. Generate with `node scripts/build-last-train-manuscript.cjs`.
