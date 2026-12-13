@@ -95,3 +95,6 @@ Shared FINITE workspace tokens, light editorial reading surface, navy story rail
 
 ## v0.7.2 — FINITE-001 complete research manuscript
 [Read/print](last-train-manuscript.html) · [Authoring notes](docs/FINITE-001-MANUSCRIPT.md). Eight expanded units, five dramatic roles, player handouts, GM worksheet and separate feedback forms. No certification. Generate with `node scripts/build-last-train-manuscript.cjs`.
+
+## v0.7.3 — Research lab
+[Research protocol](docs/FINITE-RESEARCH-PROTOCOL-v0.7.3.md). Manual and archive-seeded anonymous pilot records, individual questionnaires, explicit closure and wall time, descriptive cohort and timing summaries, validated JSON import/export. No human evidence bundled. Print heading correction. Run `node tests/research.test.cjs`.
